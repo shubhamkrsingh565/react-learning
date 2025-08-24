@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "name": "Shubham",
+      "email": "sh@test.com",
+      "age": "20",
+      "id": "c648"
+    },
+    {
+      "id": "cd48",
+      "name": "Anil",
+      "age": 23,
+      "email": "anil@test.com"
+    },
+    {
+      "id": "d628",
+      "name": "Sam",
+      "age": 22,
+      "email": "sam@test.com"
+    },
+    {
+      "id": "e658",
+      "name": "Peter",
+      "age": 34,
+      "email": "peter@test.com"
+    },
+    {
+      "id": "cf48",
+      "name": "John",
+      "age": 37,
+      "email": "john@test.com"
+    },
+    {
+      "name": "Suman",
+      "email": "suman@test.com",
+      "age": "21",
+      "id": "d4fd"
+    }
+  ]
+}
